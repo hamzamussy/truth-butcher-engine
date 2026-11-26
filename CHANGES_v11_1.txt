@@ -1,0 +1,8 @@
+TB Engine v11.1 (from the "Why You're Broke Even Though You Earn More" video)
+- edit / moves / tri: frame numbers above 9999 (videos longer than ~7 minutes) are read correctly
+- drawings and edited frames are saved as high-quality JPEG (about 6x less disk); TB_FRAME_FMT=png switches back
+- sound.py: works on long videos (low memory, fast smoothing); narrator panning works before he is placed
+- fxlayer: an effect stops at the end of the shot it starts in (no blue effects leaking into the next shot)
+- narr/space.py: places the narrator only where the pictures are already drawn (run it again as shots finish)
+- narr/direct.py: segments still marked "auto" no longer crash the editor
+- fx/lib/glass_box_shatter: realistic icy-blue shatter fitted to a wall-mounted emergency glass box (square pane)

@@ -1,0 +1,17 @@
+TB Engine v11.2 (from Mussy's review of "Why You're Broke Even Though You Earn More")
+- SOFT CORNERS EVERYWHERE: scene/vframe.pbox makes rounded boxes (radius ~12% of the middle side, TB_ROUND=0 turns it off;
+  walls, floors, roads, kerbs stay square); setpatch.box and the Blender set builder (build_sets2.box) bevel every prop.
+  All sets in scene/sets were rebuilt with the bevels.
+- Points counter: number box and bar track in Truth Butcher blue (46,122,255), white number, burgundy outline kept.
+- SOUND CHECK on every mix (post/sound.py -> sound_check.txt next to the mix):
+  every effect is cut at the end of its scene (no sound runs into an unrelated scene), max 1.2 s (long-by-nature
+  sounds like rewinds, risers, pours have their own limits), anything 4.5 dB louder than the median effect is brought
+  down, true doubles are dropped, gesture rustles at most one per 2 s (shorter, softer), whooshes never stacked,
+  footsteps evened out, crowding (4+ at once) softened, piano/cello notes ring 3 s max. A summary line at the end.
+- post/subscribe.py: a red SUBSCRIBE button with a hand cursor that clicks it on the word (plan key "subscribe").
+- post/parts.py: optional start time (seconds) to drop from the front - used when the cold open is cut.
+- ink/props.label on big phone screens: say what the screen shows (LOW BALANCE, STORAGE FULL, ...).
+- examples/broke: the whole video's shot code (lineup room with SUSPECT banners revealed one by one, rolling paper
+  statement, cafe with FAST FOOD sign, shoe shop sign, subscribe click, hooray arms seen side-on, etc.).
+Rules learned: on twos, a repeating moving pattern (drips, coins) must move less than half its spacing per drawing or
+it looks like it runs backwards; side-on cheering = both hands straight up from in front of the chest, elbows down.
